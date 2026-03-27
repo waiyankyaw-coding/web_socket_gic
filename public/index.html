@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+    <title>Web Chat</title>
+</head>
+<body>
+        <div class="flex flex-col items-center justify-center mt-[40px]">
+                 <div class="w-[1000px] h-[700px] bg-[black]/20 rounded-[12px]  flex flex-col items-center justify-between">
+                    <div class=" mt-[30px] font-serif text-[1.2vw] w-[100%]">
+                       <div class="flex justify-center"> <h1 class="text-[blue]/60 font-bold">WEB CHAT</h1></div>
+                        <div id="message_con"  class="flex flex-col items-start ml-[20px] mt-[40px] ">
+                               
+                        </div>
+                        <div  id="typing_con" class="flex flex-col gap-[10px] items-start ml-[20px] mt-[10px] ">
+                                    
+                        </div>
+
+                  
+                         
+                    </div>
+                      <div class='mb-[50px] flex justify-center items-center gap-[10px]' >
+                         <input type="text" id="input" class="w-[400px] h-[45px] border border-[blue] outline-none pl-[20px] rounded-[10px]"/>
+                         <button class="w-[100px] h-[45px] bg-[blue]/60 text-white rounded-[12px]">Send</button>
+                          </div>
+
+                 
+                 </div>
+                 
+                 <div>
+                        
+                         
+                 </div>
+           </div>
+           <script src="/socket.io/socket.io.js"></script>
+           <script src="index.js"></script>
+</body>
+</html>
